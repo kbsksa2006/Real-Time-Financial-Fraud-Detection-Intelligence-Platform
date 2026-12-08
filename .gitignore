@@ -1,0 +1,45 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.csv
+data/features/*.parquet
+data/features/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/features/.gitkeep
+
+# Models
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.pt
+!models/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databases & Logs
+fraud_logs.db
+*.log
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignored MacOS/Windows system files.
